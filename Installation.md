@@ -4,5 +4,5 @@ At OpenLogiks, we have finally decided to make logiks installation have some var
 
 * Using console and git tools
 * Using web installer
-* Using remote installer
-* Using composer
+* Using remote installer:heavy_exclamation_mark:
+* Using composer:heavy_exclamation_mark:
