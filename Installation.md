@@ -6,3 +6,7 @@ At OpenLogiks, we have finally decided to make logiks installation have some var
 * Using web installer
 * Using remote installer:heavy_exclamation_mark:
 * Using composer:heavy_exclamation_mark:
+
+
+
+Note: :heavy_exclamation_mark: Means these versions are still under discussions and a decision has not been taken.
