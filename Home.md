@@ -6,3 +6,4 @@ The standard release of Logiks, known as Logiks-Core, contains the core framewor
 
 Logiks runs on any computing platform that supports both a web server capable of running PHP (including Apache, IIS, Lighttpd, Hiawatha, Cherokee or Nginx) and a database (such as MySQL, PostgreSQL, SQLite, Oracle or Microsoft SQL Server) to store content and settings. Logiks 4.0 supports BigData DBs like MongoDB, CouchBase.
 
+Logiks has been intelligently designed for incredible flexibility, heavy customizability and total control for developers to helps them create each and everything from small sites to giant enterprise applications.
