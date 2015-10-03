@@ -9,4 +9,6 @@ At OpenLogiks, we have finally decided to make logiks installation have some var
 
 
 
+***
+
 Note: :heavy_exclamation_mark: Means these versions are still under discussions and a decision has not been taken.
