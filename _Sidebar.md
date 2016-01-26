@@ -1,6 +1,7 @@
 - [[Home]]
 - [[Installation]]
   - [[Via Git|Install-Via-Git]]
+  - [[Using logiks installer|Install-Via-Web]]
 - [[Configuration]]
 - [[System Overview|System-Overview]]
   - [[HOOKS call sequence|HOOKS-Call-Sequence]]
