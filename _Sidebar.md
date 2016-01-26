@@ -1,5 +1,6 @@
 - [[Home]]
 - [[Installation]]
+  - [[Via Git|Install-Via-Git]]
 - [[Configuration]]
 - [[System Overview|System-Overview]]
   - [[HOOKS call sequence|HOOKS-Call-Sequence]]
