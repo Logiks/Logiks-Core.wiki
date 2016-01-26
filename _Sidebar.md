@@ -1,5 +1,5 @@
 - [[Home]]
-- [[Installation]]
+- [[Logiks-Installation]]
   - [[Via Git|Install-Via-Git]]
   - [[Using logiks installer|Install-Via-Web-Installer]]
 - [[Configuration]]
