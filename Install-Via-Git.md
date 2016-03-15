@@ -1,5 +1,3 @@
-# Installation Of Logiks Core Via GIT
-
 ### Basic Installation : Install Logiks Core
 
 * Clone the remote Logiks repositary from https://github.com/Logiks/Logiks-Core.git into a local folder on your webserver, call it LOGIKS-ROOT. `git clone https://github.com/Logiks/Logiks-Core.git ./`
