@@ -4,5 +4,6 @@
   - [[Using logiks installer|Install-Via-Web-Installer]]
 - [[Configuration]]
 - [[System Overview|System-Overview]]
+  - [[Glossary|Logiks-Glossary]]
   - [[HOOKS call sequence|HOOKS-Call-Sequence]]
   - [[Error and Logging|Error-Logs]]
