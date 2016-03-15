@@ -4,8 +4,7 @@ At OpenLogiks, we have finally decided to make logiks installation have some var
 
 * [[Using console and git tools|Install-via-git]]
 * [[Using logiks installer|Install-Via-Web-Installer]]
-* Using remote installer :exclamation:
-* Using composer and packagist :exclamation:
+* Using remote installer (A One Click Remote Installation Solution)
 
 
 
