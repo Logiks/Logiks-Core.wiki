@@ -1,4 +1,4 @@
-#Welcome to the Logiks wiki!
+# Welcome to the Logiks wiki!
 
 Logiks is a free, open source PHP web application framework, designed for RAD development of multi tenant applications. Logiks is released under the MIT license, with its source code hosted on GitHub. It can be used to create range of web projects from personal blogs to corporate, political, and government sites including openlogiks.org. It is also used for knowledge management and business collaboration.
 
